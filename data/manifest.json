@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "generated": "2026-11-22T10:20:37.299Z",
+  "generated": "2026-11-29T10:50:41.979Z",
   "countries": {
     "AO": {
       "name": "Angola",
@@ -277,10 +277,10 @@
         37.09,
         11.98
       ],
-      "stationCount": 2051,
-      "railwayCount": 16113,
+      "stationCount": 2086,
+      "railwayCount": 16278,
       "hasData": true,
-      "lastUpdated": "2026-11-22T09:47:30.074Z"
+      "lastUpdated": "2026-11-29T10:24:00.616Z"
     },
     "EG": {
       "name": "Egypt",
@@ -291,10 +291,10 @@
         31.67,
         36.9
       ],
-      "stationCount": 1640,
-      "railwayCount": 6371,
+      "stationCount": 1646,
+      "railwayCount": 6373,
       "hasData": true,
-      "lastUpdated": "2026-11-22T09:47:30.074Z"
+      "lastUpdated": "2026-11-29T10:24:00.616Z"
     },
     "LY": {
       "name": "Libya",
@@ -308,7 +308,7 @@
       "stationCount": 37,
       "railwayCount": 139,
       "hasData": true,
-      "lastUpdated": "2026-11-22T09:47:30.074Z"
+      "lastUpdated": "2026-11-29T10:24:00.616Z"
     },
     "MA": {
       "name": "Morocco",
@@ -319,10 +319,10 @@
         35.93,
         -0.99
       ],
-      "stationCount": 1192,
-      "railwayCount": 4453,
+      "stationCount": 1193,
+      "railwayCount": 4499,
       "hasData": true,
-      "lastUpdated": "2026-11-22T09:47:30.074Z"
+      "lastUpdated": "2026-11-29T10:24:00.616Z"
     },
     "SD": {
       "name": "Sudan",
@@ -334,9 +334,9 @@
         38.58
       ],
       "stationCount": 232,
-      "railwayCount": 1844,
+      "railwayCount": 1845,
       "hasData": true,
-      "lastUpdated": "2026-11-22T09:47:30.074Z"
+      "lastUpdated": "2026-11-29T10:24:00.616Z"
     },
     "TN": {
       "name": "Tunisia",
@@ -350,7 +350,7 @@
       "stationCount": 1134,
       "railwayCount": 3992,
       "hasData": true,
-      "lastUpdated": "2026-11-22T09:47:30.074Z"
+      "lastUpdated": "2026-11-29T10:24:00.616Z"
     },
     "BW": {
       "name": "Botswana",

@@ -8,8 +8,8 @@
     37.09,
     11.98
   ],
-  "extracted": "2026-11-22T09:36:18.349Z",
-  "count": 2051,
+  "extracted": "2026-11-29T10:06:13.807Z",
+  "count": 2086,
   "stations": [
     {
       "id": 6703164998,
@@ -100,17 +100,17 @@
       "country": "DZ"
     },
     {
-      "id": 2157198889,
-      "lat": 31.020488,
-      "lon": -2.719511,
+      "id": 13565642704,
+      "lat": 31.053319,
+      "lon": -2.643473,
       "name": "Abadla",
-      "type": "station",
+      "type": "stop",
       "country": "DZ"
     },
     {
       "id": 13565642705,
       "lat": 31.053384,
-      "lon": -2.643553,
+      "lon": -2.643706,
       "name": "Abadla",
       "type": "station",
       "country": "DZ"
@@ -221,8 +221,24 @@
     },
     {
       "id": 10652272800,
-      "lat": 34.897648,
-      "lon": 1.10723,
+      "lat": 34.897635,
+      "lon": 1.10716,
+      "name": "Aïn Kermes",
+      "type": "stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14407477158,
+      "lat": 34.897671,
+      "lon": 1.107149,
+      "name": "Aïn Kermes",
+      "type": "stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14407477159,
+      "lat": 34.897529,
+      "lon": 1.107193,
       "name": "Aïn Kermes",
       "type": "stop",
       "country": "DZ"
@@ -361,6 +377,14 @@
       "lon": 4.454629,
       "name": "Allaghane",
       "type": "halt",
+      "country": "DZ"
+    },
+    {
+      "id": 192079849,
+      "lat": 35.857073,
+      "lon": -0.308825,
+      "name": "Ancienne gare d'Arzew",
+      "type": "station",
       "country": "DZ"
     },
     {
@@ -797,8 +821,8 @@
     },
     {
       "id": 3251492467,
-      "lat": 32.050796,
-      "lon": -1.247219,
+      "lat": 32.050823,
+      "lon": -1.247151,
       "name": "Béni Ounif",
       "type": "station",
       "country": "DZ"
@@ -2284,14 +2308,6 @@
       "country": "DZ"
     },
     {
-      "id": 10652272799,
-      "lat": 34.98654,
-      "lon": 1.158184,
-      "name": "Frenda train station",
-      "type": "station",
-      "country": "DZ"
-    },
-    {
       "id": 5543463828,
       "lat": 36.189214,
       "lon": 5.3935,
@@ -3740,14 +3756,6 @@
       "country": "DZ"
     },
     {
-      "id": 246158659,
-      "lat": 35.316513,
-      "lon": -0.051987,
-      "name": "Gare routière محطة الحافلات",
-      "type": "station",
-      "country": "DZ"
-    },
-    {
       "id": 300193566,
       "lat": 36.644336,
       "lon": 2.773545,
@@ -3772,18 +3780,26 @@
       "country": "DZ"
     },
     {
-      "id": 432511417,
-      "lat": 27.881249,
-      "lon": -0.280247,
-      "name": "Gare routière;محطة الحافلات",
-      "type": "station",
-      "country": "DZ"
-    },
-    {
       "id": 3744236725,
       "lat": 34.843266,
       "lon": -1.721686,
       "name": "Gare Routière;محطة الحافلات",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 432511417,
+      "lat": 27.881249,
+      "lon": -0.280247,
+      "name": "Gare routière;محطة ��لحافلات",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 246158659,
+      "lat": 35.316513,
+      "lon": -0.051987,
+      "name": "Gare routi��re محطة الحافلات",
       "type": "station",
       "country": "DZ"
     },
@@ -5352,7 +5368,7 @@
       "lat": 33.946412,
       "lon": -0.002415,
       "name": "Rezaïna",
-      "type": "station",
+      "type": "disused_station",
       "country": "DZ"
     },
     {
@@ -10494,7 +10510,7 @@
     {
       "id": 11346386811,
       "lat": 34.327234,
-      "lon": 0.08116,
+      "lon": 0.081495,
       "name": "Tin Brahim",
       "type": "station",
       "country": "DZ"
@@ -10716,6 +10732,14 @@
       "country": "DZ"
     },
     {
+      "id": 10652272799,
+      "lat": 34.986525,
+      "lon": 1.158291,
+      "name": "Unnamed (node 10652272799)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
       "id": 10771712694,
       "lat": 36.245039,
       "lon": 2.239187,
@@ -10913,22 +10937,6 @@
       "lon": -0.379536,
       "name": "Unnamed (node 12883535656)",
       "type": "buffer_stop",
-      "country": "DZ"
-    },
-    {
-      "id": 12883546291,
-      "lat": 34.413553,
-      "lon": 0.095815,
-      "name": "Unnamed (node 12883546291)",
-      "type": "station",
-      "country": "DZ"
-    },
-    {
-      "id": 12883546293,
-      "lat": 34.550784,
-      "lon": 0.260306,
-      "name": "Unnamed (node 12883546293)",
-      "type": "station",
       "country": "DZ"
     },
     {
@@ -12180,6 +12188,174 @@
       "country": "DZ"
     },
     {
+      "id": 14405699832,
+      "lat": 34.994326,
+      "lon": 1.159954,
+      "name": "Unnamed (node 14405699832)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14405699843,
+      "lat": 34.983413,
+      "lon": 1.157649,
+      "name": "Unnamed (node 14405699843)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14407477152,
+      "lat": 34.899411,
+      "lon": 1.116114,
+      "name": "Unnamed (node 14407477152)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14407477169,
+      "lat": 34.896709,
+      "lon": 1.102914,
+      "name": "Unnamed (node 14407477169)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14409821836,
+      "lat": 34.483628,
+      "lon": 0.222849,
+      "name": "Unnamed (node 14409821836)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 14409821860,
+      "lat": 34.45186,
+      "lon": 0.164857,
+      "name": "Unnamed (node 14409821860)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 14409821878,
+      "lat": 34.250087,
+      "lon": 0.068163,
+      "name": "Unnamed (node 14409821878)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 14409849731,
+      "lat": 34.143882,
+      "lon": 0.069043,
+      "name": "Unnamed (node 14409849731)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 14410214685,
+      "lat": 33.5473,
+      "lon": -0.248221,
+      "name": "Unnamed (node 14410214685)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14410214687,
+      "lat": 33.547486,
+      "lon": -0.248408,
+      "name": "Unnamed (node 14410214687)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14410214689,
+      "lat": 33.553292,
+      "lon": -0.242407,
+      "name": "Unnamed (node 14410214689)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14410214690,
+      "lat": 33.551018,
+      "lon": -0.242441,
+      "name": "Unnamed (node 14410214690)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14410214692,
+      "lat": 33.552135,
+      "lon": -0.24406,
+      "name": "Unnamed (node 14410214692)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14410234534,
+      "lat": 33.54302,
+      "lon": -0.256206,
+      "name": "Unnamed (node 14410234534)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14415869891,
+      "lat": 33.652756,
+      "lon": 1.049446,
+      "name": "Unnamed (node 14415869891)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14415870012,
+      "lat": 33.645507,
+      "lon": 1.038992,
+      "name": "Unnamed (node 14415870012)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14415870013,
+      "lat": 33.645699,
+      "lon": 1.039178,
+      "name": "Unnamed (node 14415870013)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14415893322,
+      "lat": 33.54293,
+      "lon": -0.255384,
+      "name": "Unnamed (node 14415893322)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14415893323,
+      "lat": 33.542832,
+      "lon": -0.254255,
+      "name": "Unnamed (node 14415893323)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14416874123,
+      "lat": 32.053934,
+      "lon": -1.248974,
+      "name": "Unnamed (node 14416874123)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 14416874159,
+      "lat": 32.054647,
+      "lon": -1.25837,
+      "name": "Unnamed (node 14416874159)",
+      "type": "buffer_stop",
+      "country": "DZ"
+    },
+    {
       "id": 1858040675,
       "lat": 36.358503,
       "lon": 6.605721,
@@ -12677,16 +12853,16 @@
     },
     {
       "id": 9357961826,
-      "lat": 31.925437,
-      "lon": -1.843043,
+      "lat": 31.925374,
+      "lon": -1.843102,
       "name": "Unnamed (node 9357961826)",
-      "type": "station",
+      "type": "disused_station",
       "country": "DZ"
     },
     {
       "id": 9357961836,
-      "lat": 32.01085,
-      "lon": -1.661642,
+      "lat": 32.010988,
+      "lon": -1.661068,
       "name": "Unnamed (node 9357961836)",
       "type": "station",
       "country": "DZ"
@@ -13204,17 +13380,9 @@
       "country": "DZ"
     },
     {
-      "id": 1014307672,
-      "lat": 31.927866,
-      "lon": -1.838327,
-      "name": "Unnamed (way 1014307672)",
-      "type": "station",
-      "country": "DZ"
-    },
-    {
       "id": 1014307674,
-      "lat": 32.010785,
-      "lon": -1.660992,
+      "lat": 32.010779,
+      "lon": -1.660975,
       "name": "Unnamed (way 1014307674)",
       "type": "station",
       "country": "DZ"
@@ -13472,14 +13640,6 @@
       "lat": 35.701899,
       "lon": 2.885854,
       "name": "Unnamed (way 1127859106)",
-      "type": "station",
-      "country": "DZ"
-    },
-    {
-      "id": 1144433560,
-      "lat": 34.897887,
-      "lon": 1.107093,
-      "name": "Unnamed (way 1144433560)",
       "type": "station",
       "country": "DZ"
     },
@@ -13881,6 +14041,78 @@
       "lon": 0.15866,
       "name": "Unnamed (way 1582448755)",
       "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 1583159939,
+      "lat": 34.986786,
+      "lon": 1.157979,
+      "name": "Unnamed (way 1583159939)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 1583159953,
+      "lat": 34.986392,
+      "lon": 1.157887,
+      "name": "Unnamed (way 1583159953)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 1583721867,
+      "lat": 34.451988,
+      "lon": 0.164772,
+      "name": "Unnamed (way 1583721867)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 1583721869,
+      "lat": 34.483837,
+      "lon": 0.222865,
+      "name": "Unnamed (way 1583721869)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 1583721870,
+      "lat": 34.414198,
+      "lon": 0.096692,
+      "name": "Unnamed (way 1583721870)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 1583721871,
+      "lat": 34.327253,
+      "lon": 0.081259,
+      "name": "Unnamed (way 1583721871)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 1583721872,
+      "lat": 34.250068,
+      "lon": 0.067883,
+      "name": "Unnamed (way 1583721872)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 1583803876,
+      "lat": 33.640416,
+      "lon": 0.315167,
+      "name": "Unnamed (way 1583803876)",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 1584994640,
+      "lat": 32.018301,
+      "lon": -1.608357,
+      "name": "Unnamed (way 1584994640)",
+      "type": "disused_station",
       "country": "DZ"
     },
     {
@@ -15093,8 +15325,8 @@
     },
     {
       "id": 307163897,
-      "lat": 32.05088,
-      "lon": -1.247066,
+      "lat": 32.050896,
+      "lon": -1.247055,
       "name": "بني ونيف",
       "type": "station",
       "country": "DZ"
@@ -15208,7 +15440,7 @@
       "lat": 36.709584,
       "lon": 3.090223,
       "name": "جسر قسنطينة",
-      "type": "station",
+      "type": "stop",
       "country": "DZ"
     },
     {
@@ -15229,8 +15461,16 @@
     },
     {
       "id": 9357647100,
-      "lat": 31.798221,
-      "lon": -2.064295,
+      "lat": 31.798322,
+      "lon": -2.064404,
+      "name": "حاسي الهواري",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 1014276035,
+      "lat": 31.798216,
+      "lon": -2.064301,
       "name": "حاسي الهواري",
       "type": "station",
       "country": "DZ"
@@ -15321,6 +15561,22 @@
       "lon": 5.331193,
       "name": "سيد روحو",
       "type": "tram_stop",
+      "country": "DZ"
+    },
+    {
+      "id": 12883546293,
+      "lat": 34.550809,
+      "lon": 0.260161,
+      "name": "سيدي احمد",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 1583669716,
+      "lat": 34.550888,
+      "lon": 0.26025,
+      "name": "سيدي احمد محطة سكك حديدية",
+      "type": "station",
       "country": "DZ"
     },
     {
@@ -15488,6 +15744,14 @@
       "lat": 36.744415,
       "lon": 6.42243,
       "name": "عين قشرة",
+      "type": "station",
+      "country": "DZ"
+    },
+    {
+      "id": 10797298380,
+      "lat": 34.897767,
+      "lon": 1.107167,
+      "name": "عين كرمس",
       "type": "station",
       "country": "DZ"
     },
@@ -15844,19 +16108,27 @@
       "country": "DZ"
     },
     {
-      "id": 10797298380,
-      "lat": 34.897773,
-      "lon": 1.107084,
+      "id": 1144433560,
+      "lat": 34.89788,
+      "lon": 1.107133,
       "name": "محطة القطار عين كرمس",
       "type": "station",
       "country": "DZ"
     },
     {
       "id": 10601903926,
-      "lat": 34.986512,
-      "lon": 1.158413,
+      "lat": 34.986543,
+      "lon": 1.158249,
       "name": "محطة القطار فرندة",
       "type": "stop",
+      "country": "DZ"
+    },
+    {
+      "id": 1583159926,
+      "lat": 34.986546,
+      "lon": 1.157922,
+      "name": "محطة القطار فرندة",
+      "type": "station",
       "country": "DZ"
     },
     {
@@ -16337,6 +16609,14 @@
       "lon": 8.125197,
       "name": "مشتت طاكوكا",
       "type": "halt",
+      "country": "DZ"
+    },
+    {
+      "id": 12883546291,
+      "lat": 34.413553,
+      "lon": 0.095815,
+      "name": "مصباح",
+      "type": "station",
       "country": "DZ"
     },
     {

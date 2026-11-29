@@ -8,8 +8,8 @@
     31.67,
     36.9
   ],
-  "extracted": "2026-11-22T09:38:33.611Z",
-  "count": 1640,
+  "extracted": "2026-11-29T10:11:08.914Z",
+  "count": 1646,
   "stations": [
     {
       "id": 12208556747,
@@ -380,6 +380,22 @@
       "country": "EG"
     },
     {
+      "id": 1612469048,
+      "lat": 30.159479,
+      "lon": 31.610923,
+      "name": "Al Bahr Station (Al Shrouq)",
+      "type": "station",
+      "country": "EG"
+    },
+    {
+      "id": 1612469330,
+      "lat": 30.159598,
+      "lon": 31.611027,
+      "name": "Al Bahr Station (Al Shrouq)",
+      "type": "station",
+      "country": "EG"
+    },
+    {
       "id": 6475513505,
       "lat": 30.037268,
       "lon": 31.252363,
@@ -440,6 +456,22 @@
       "lat": 30.115529,
       "lon": 31.306499,
       "name": "Al Matareyya Sq. Station",
+      "type": "station",
+      "country": "EG"
+    },
+    {
+      "id": 12379004393,
+      "lat": 30.019507,
+      "lon": 31.382717,
+      "name": "Al Moshir Tantawy Monorail Station",
+      "type": "station",
+      "country": "EG"
+    },
+    {
+      "id": 13886613163,
+      "lat": 30.019022,
+      "lon": 31.383098,
+      "name": "Al Moshir Tantawy Monorail Station",
       "type": "station",
       "country": "EG"
     },
@@ -988,17 +1020,17 @@
       "country": "EG"
     },
     {
-      "id": 5022251435,
-      "lat": 29.97228,
-      "lon": 31.246933,
+      "id": 6113816543,
+      "lat": 29.971968,
+      "lon": 31.246912,
       "name": "Dar Al Salam Police Station",
       "type": "station",
       "country": "EG"
     },
     {
-      "id": 6455880571,
-      "lat": 29.972092,
-      "lon": 31.246891,
+      "id": 6654608589,
+      "lat": 29.972129,
+      "lon": 31.246981,
       "name": "Dar Al Salam Police Station",
       "type": "station",
       "country": "EG"
@@ -1436,9 +1468,9 @@
       "country": "EG"
     },
     {
-      "id": 5486343132,
-      "lat": 30.029649,
-      "lon": 31.022454,
+      "id": 1852111750,
+      "lat": 30.030035,
+      "lon": 31.024018,
       "name": "Hyper One (Sheikh Zayed - Station)",
       "type": "station",
       "country": "EG"
@@ -1712,6 +1744,22 @@
       "lat": 30.022728,
       "lon": 31.244081,
       "name": "Masaken Zainhom Station",
+      "type": "station",
+      "country": "EG"
+    },
+    {
+      "id": 7699792250,
+      "lat": 30.138272,
+      "lon": 31.264106,
+      "name": "Master Gas Station (Bahteem)",
+      "type": "station",
+      "country": "EG"
+    },
+    {
+      "id": 7699793098,
+      "lat": 30.138119,
+      "lon": 31.264494,
+      "name": "Master Gas Station (Bahteem)",
       "type": "station",
       "country": "EG"
     },
@@ -10839,7 +10887,7 @@
       "id": 12799901547,
       "lat": 30.06287,
       "lon": 31.169781,
-      "name": "محطة الدائ��ي",
+      "name": "محطة الدائري",
       "type": "station",
       "country": "EG"
     },

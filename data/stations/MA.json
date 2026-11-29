@@ -8,8 +8,8 @@
     35.93,
     -0.99
   ],
-  "extracted": "2026-11-22T09:42:23.191Z",
-  "count": 1192,
+  "extracted": "2026-11-29T10:17:53.877Z",
+  "count": 1193,
   "stations": [
     {
       "id": 11863124389,
@@ -1393,14 +1393,6 @@
       "lon": -2.511402,
       "name": "El Aïoun Sidi Mellouk العيون سيدي ملوك",
       "type": "station",
-      "country": "MA"
-    },
-    {
-      "id": 10127222040,
-      "lat": 33.56042,
-      "lon": -7.552682,
-      "name": "El Allam-El Harti",
-      "type": "tram_stop",
       "country": "MA"
     },
     {
@@ -3132,14 +3124,6 @@
       "country": "MA"
     },
     {
-      "id": 1293735351,
-      "lat": 33.220611,
-      "lon": -8.510714,
-      "name": "Gare Routière d'El Jadida",
-      "type": "station",
-      "country": "MA"
-    },
-    {
       "id": 5584402423,
       "lat": 32.27038,
       "lon": -4.489175,
@@ -3392,6 +3376,14 @@
       "lat": 31.636096,
       "lon": -7.998962,
       "name": "Gare Routière Voyageurs Marrakesh",
+      "type": "station",
+      "country": "MA"
+    },
+    {
+      "id": 1293735351,
+      "lat": 33.220611,
+      "lon": -8.510714,
+      "name": "Gare Routi��re d'El Jadida",
       "type": "station",
       "country": "MA"
     },
@@ -4216,6 +4208,14 @@
       "lat": 34.04541,
       "lon": -5.004293,
       "name": "La gare de Fes",
+      "type": "station",
+      "country": "MA"
+    },
+    {
+      "id": 14427671662,
+      "lat": 31.619251,
+      "lon": -7.987753,
+      "name": "La gare de la medina",
       "type": "station",
       "country": "MA"
     },
@@ -6240,6 +6240,14 @@
       "lat": 35.726711,
       "lon": -5.755594,
       "name": "Station Afriquia Tanger",
+      "type": "station",
+      "country": "MA"
+    },
+    {
+      "id": 14425099101,
+      "lat": 33.067334,
+      "lon": -7.23514,
+      "name": "Station afriquia محطة افريقيا",
       "type": "station",
       "country": "MA"
     },
