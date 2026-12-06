@@ -8,7 +8,7 @@
     13.89,
     14.68
   ],
-  "extracted": "2026-11-08T09:22:55.992Z",
+  "extracted": "2026-12-06T10:36:26.940Z",
   "count": 771,
   "stations": [
     {
@@ -679,7 +679,7 @@
       "id": 6245897892,
       "lat": 4.775628,
       "lon": 7.010985,
-      "name": "Azikiwe Station",
+      "name": "Azikiwe",
       "type": "stop",
       "country": "NG"
     },
@@ -4431,7 +4431,7 @@
       "id": 1855084842,
       "lat": 4.765095,
       "lon": 7.016466,
-      "name": "Port Harcourt Station",
+      "name": "Port Harcourt",
       "type": "station",
       "country": "NG"
     },
@@ -6007,7 +6007,7 @@
       "id": 6245897677,
       "lat": 4.781237,
       "lon": 7.006118,
-      "name": "UTC Station",
+      "name": "UTC",
       "type": "stop",
       "country": "NG"
     },

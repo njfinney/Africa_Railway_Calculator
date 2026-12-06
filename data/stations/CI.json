@@ -8,8 +8,8 @@
     10.74,
     -2.49
   ],
-  "extracted": "2026-11-08T08:54:59.627Z",
-  "count": 1214,
+  "extracted": "2026-12-06T10:13:52.083Z",
+  "count": 1213,
   "stations": [
     {
       "id": 9300351953,
@@ -3293,8 +3293,8 @@
     },
     {
       "id": 5213164346,
-      "lat": 5.315826,
-      "lon": -4.014809,
+      "lat": 5.315592,
+      "lon": -4.014678,
       "name": "Gare lagunaire Aqualines du Plateau",
       "type": "station",
       "country": "CI"
@@ -3444,17 +3444,9 @@
       "country": "CI"
     },
     {
-      "id": 11525600669,
-      "lat": 5.315691,
-      "lon": -4.014764,
-      "name": "Gare Lagunaire Plateau SOTRA",
-      "type": "station",
-      "country": "CI"
-    },
-    {
       "id": 5425049474,
-      "lat": 5.314151,
-      "lon": -4.016877,
+      "lat": 5.314245,
+      "lon": -4.016916,
       "name": "Gare Lagunaire Plateau STL",
       "type": "station",
       "country": "CI"
@@ -7887,7 +7879,7 @@
       "id": 1625055510,
       "lat": 5.27276,
       "lon": -3.592029,
-      "name": "Station Service Total Bonoua Hotel",
+      "name": "Station Service Total Bonoua Hôpital",
       "type": "station",
       "country": "CI"
     },

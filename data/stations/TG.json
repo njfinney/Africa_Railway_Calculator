@@ -8,8 +8,8 @@
     11.14,
     1.81
   ],
-  "extracted": "2026-11-08T09:28:41.280Z",
-  "count": 178,
+  "extracted": "2026-12-06T10:44:50.687Z",
+  "count": 179,
   "stations": [
     {
       "id": 8791863125,
@@ -416,6 +416,14 @@
       "lat": 6.24103,
       "lon": 1.626346,
       "name": "Gare Routière de Sanvee-Condji",
+      "type": "station",
+      "country": "TG"
+    },
+    {
+      "id": 1588997476,
+      "lat": 6.240318,
+      "lon": 1.611885,
+      "name": "Gare Routière de Yessouvito",
       "type": "station",
       "country": "TG"
     },

@@ -8,8 +8,8 @@
     16.69,
     -11.36
   ],
-  "extracted": "2026-11-08T09:25:25.545Z",
-  "count": 269,
+  "extracted": "2026-12-06T10:38:12.581Z",
+  "count": 268,
   "stations": [
     {
       "id": 14160412786,
@@ -56,7 +56,7 @@
       "lat": 14.739622,
       "lon": -17.403518,
       "name": "Baux Maraîchers",
-      "type": "halt",
+      "type": "stop",
       "country": "SN"
     },
     {
@@ -325,16 +325,16 @@
     },
     {
       "id": 4356752387,
-      "lat": 14.703228,
-      "lon": -17.042104,
+      "lat": 14.703234,
+      "lon": -17.042148,
       "name": "Gare de Péage A 1 et A 2",
       "type": "station",
       "country": "SN"
     },
     {
       "id": 6192243765,
-      "lat": 14.697539,
-      "lon": -17.040677,
+      "lat": 14.697515,
+      "lon": -17.040746,
       "name": "Gare de Péage A 1 et A 2",
       "type": "station",
       "country": "SN"
@@ -2153,14 +2153,6 @@
       "lon": -17.356529,
       "name": "Yeumbeul",
       "type": "stop",
-      "country": "SN"
-    },
-    {
-      "id": 13859255781,
-      "lat": 14.764761,
-      "lon": -17.356246,
-      "name": "Yeumbeul",
-      "type": "station",
       "country": "SN"
     }
   ]

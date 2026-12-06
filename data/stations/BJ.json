@@ -8,8 +8,8 @@
     12.42,
     3.85
   ],
-  "extracted": "2026-11-08T08:50:22.536Z",
-  "count": 188,
+  "extracted": "2026-12-06T10:08:59.674Z",
+  "count": 189,
   "stations": [
     {
       "id": 4434573038,
@@ -320,6 +320,14 @@
       "lat": 6.380274,
       "lon": 2.380005,
       "name": "Gare routière",
+      "type": "station",
+      "country": "BJ"
+    },
+    {
+      "id": 1584474706,
+      "lat": 6.38632,
+      "lon": 2.209556,
+      "name": "Gare Routière",
       "type": "station",
       "country": "BJ"
     },

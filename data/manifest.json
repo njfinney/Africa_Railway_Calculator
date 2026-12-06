@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "generated": "2026-11-29T10:50:41.979Z",
+  "generated": "2026-12-06T10:46:23.327Z",
   "countries": {
     "AO": {
       "name": "Angola",
@@ -487,10 +487,10 @@
         12.42,
         3.85
       ],
-      "stationCount": 188,
+      "stationCount": 189,
       "railwayCount": 552,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "BF": {
       "name": "Burkina Faso",
@@ -504,7 +504,7 @@
       "stationCount": 376,
       "railwayCount": 626,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "CI": {
       "name": "Côte d'Ivoire",
@@ -515,10 +515,10 @@
         10.74,
         -2.49
       ],
-      "stationCount": 1214,
+      "stationCount": 1213,
       "railwayCount": 572,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "GM": {
       "name": "Gambia",
@@ -532,7 +532,7 @@
       "stationCount": 49,
       "railwayCount": 5,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "GH": {
       "name": "Ghana",
@@ -543,10 +543,10 @@
         11.17,
         1.19
       ],
-      "stationCount": 747,
+      "stationCount": 750,
       "railwayCount": 364,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "GN": {
       "name": "Guinea",
@@ -558,9 +558,9 @@
         -7.64
       ],
       "stationCount": 338,
-      "railwayCount": 1271,
+      "railwayCount": 1269,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "GW": {
       "name": "Guinea-Bissau",
@@ -574,7 +574,7 @@
       "stationCount": 2,
       "railwayCount": 122,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "LR": {
       "name": "Liberia",
@@ -588,7 +588,7 @@
       "stationCount": 140,
       "railwayCount": 88,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "ML": {
       "name": "Mali",
@@ -599,10 +599,10 @@
         25,
         4.27
       ],
-      "stationCount": 489,
+      "stationCount": 493,
       "railwayCount": 1251,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "MR": {
       "name": "Mauritania",
@@ -616,7 +616,7 @@
       "stationCount": 62,
       "railwayCount": 354,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "NE": {
       "name": "Niger",
@@ -630,7 +630,7 @@
       "stationCount": 363,
       "railwayCount": 169,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "NG": {
       "name": "Nigeria",
@@ -644,7 +644,7 @@
       "stationCount": 771,
       "railwayCount": 1962,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "SN": {
       "name": "Senegal",
@@ -655,10 +655,10 @@
         16.69,
         -11.36
       ],
-      "stationCount": 269,
+      "stationCount": 268,
       "railwayCount": 485,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "SL": {
       "name": "Sierra Leone",
@@ -669,10 +669,10 @@
         10,
         -10.28
       ],
-      "stationCount": 74,
-      "railwayCount": 266,
+      "stationCount": 75,
+      "railwayCount": 264,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.098Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     },
     "TG": {
       "name": "Togo",
@@ -683,10 +683,10 @@
         11.14,
         1.81
       ],
-      "stationCount": 178,
+      "stationCount": 179,
       "railwayCount": 317,
       "hasData": true,
-      "lastUpdated": "2026-11-08T09:29:31.099Z"
+      "lastUpdated": "2026-12-06T10:45:41.128Z"
     }
   }
 }

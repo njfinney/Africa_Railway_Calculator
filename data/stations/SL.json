@@ -8,8 +8,8 @@
     10,
     -10.28
   ],
-  "extracted": "2026-11-08T09:27:05.877Z",
-  "count": 74,
+  "extracted": "2026-12-06T10:41:16.797Z",
+  "count": 75,
   "stations": [
     {
       "id": 4530647922,
@@ -128,6 +128,14 @@
       "lat": 8.483232,
       "lon": -13.259075,
       "name": "Congo Cross Police Station",
+      "type": "station",
+      "country": "SL"
+    },
+    {
+      "id": 14455181383,
+      "lat": 8.135336,
+      "lon": -11.247215,
+      "name": "Dodo (Goma) Hydroelectric Power Station",
       "type": "station",
       "country": "SL"
     },

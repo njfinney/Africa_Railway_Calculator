@@ -8,8 +8,8 @@
     11.17,
     1.19
   ],
-  "extracted": "2026-11-08T08:58:37.296Z",
-  "count": 747,
+  "extracted": "2026-12-06T10:19:24.301Z",
+  "count": 750,
   "stations": [
     {
       "id": 6968590872,
@@ -212,17 +212,17 @@
       "country": "GH"
     },
     {
-      "id": 6102719268,
-      "lat": 8.852955,
-      "lon": 0.057582,
-      "name": "Accra station",
+      "id": 1022640689,
+      "lat": 5.112769,
+      "lon": -1.241385,
+      "name": "Accra Station",
       "type": "station",
       "country": "GH"
     },
     {
-      "id": 1022640689,
-      "lat": 5.112769,
-      "lon": -1.241385,
+      "id": 6102719268,
+      "lat": 8.852955,
+      "lon": 0.057582,
       "name": "Accra Station",
       "type": "station",
       "country": "GH"
@@ -1124,6 +1124,14 @@
       "country": "GH"
     },
     {
+      "id": 12036832484,
+      "lat": 5.658873,
+      "lon": 0.033046,
+      "name": "Bankuman Station",
+      "type": "station",
+      "country": "GH"
+    },
+    {
       "id": 913238178,
       "lat": 6.700312,
       "lon": -1.421847,
@@ -1216,6 +1224,14 @@
       "lat": 5.568794,
       "lon": -2.014629,
       "name": "Bogoso station",
+      "type": "station",
+      "country": "GH"
+    },
+    {
+      "id": 14416925869,
+      "lat": 5.684595,
+      "lon": -0.210348,
+      "name": "Bohye Taxi Station",
       "type": "station",
       "country": "GH"
     },
@@ -2303,7 +2319,7 @@
       "id": 12046305776,
       "lat": 5.726503,
       "lon": -0.011894,
-      "name": "Gowell Fuel station",
+      "name": "Gowell Fuel Station",
       "type": "station",
       "country": "GH"
     },
@@ -2456,14 +2472,6 @@
       "lat": 7.407036,
       "lon": 0.465927,
       "name": "Jasikan Lorry Station & Market",
-      "type": "station",
-      "country": "GH"
-    },
-    {
-      "id": 7746309386,
-      "lat": 4.99308,
-      "lon": -2.428258,
-      "name": "JD Filling Station",
       "type": "station",
       "country": "GH"
     },
@@ -3564,18 +3572,18 @@
       "country": "GH"
     },
     {
-      "id": 12915414300,
-      "lat": 6.143286,
-      "lon": 0.006744,
-      "name": "New Police Station",
+      "id": 2330378605,
+      "lat": 11.052733,
+      "lon": -0.244738,
+      "name": "New Lorry Station",
       "type": "station",
       "country": "GH"
     },
     {
-      "id": 2330378605,
-      "lat": 11.052733,
-      "lon": -0.244738,
-      "name": "New Station",
+      "id": 12915414300,
+      "lat": 6.143286,
+      "lon": 0.006744,
+      "name": "New Police Station",
       "type": "station",
       "country": "GH"
     },
@@ -4196,6 +4204,14 @@
       "country": "GH"
     },
     {
+      "id": 7348800682,
+      "lat": 5.60826,
+      "lon": -0.131101,
+      "name": "Penny Taxi Station",
+      "type": "station",
+      "country": "GH"
+    },
+    {
       "id": 5021004838,
       "lat": 5.646172,
       "lon": -0.290225,
@@ -4573,8 +4589,8 @@
     },
     {
       "id": 692031854,
-      "lat": 5.116723,
-      "lon": -1.29218,
+      "lat": 5.116726,
+      "lon": -1.292181,
       "name": "Science Shuttle Station",
       "type": "station",
       "country": "GH"
@@ -5292,14 +5308,6 @@
       "country": "GH"
     },
     {
-      "id": 6102518710,
-      "lat": 8.853149,
-      "lon": 0.057153,
-      "name": "Trotro station",
-      "type": "station",
-      "country": "GH"
-    },
-    {
       "id": 10755414784,
       "lat": 9.82727,
       "lon": -2.681449,
@@ -5316,6 +5324,14 @@
       "country": "GH"
     },
     {
+      "id": 6102518710,
+      "lat": 8.853149,
+      "lon": 0.057153,
+      "name": "Trotro Station",
+      "type": "station",
+      "country": "GH"
+    },
+    {
       "id": 7660522773,
       "lat": 9.085126,
       "lon": -1.818414,
@@ -5327,7 +5343,7 @@
       "id": 6100130114,
       "lat": 9.444652,
       "lon": -0.006219,
-      "name": "Trotro station Tamale",
+      "name": "Trotro Station Tamale",
       "type": "station",
       "country": "GH"
     },
@@ -5944,6 +5960,14 @@
       "lat": 5.974066,
       "lon": -1.872936,
       "name": "Wompam",
+      "type": "station",
+      "country": "GH"
+    },
+    {
+      "id": 8917474236,
+      "lat": 7.004471,
+      "lon": 0.308092,
+      "name": "Xpress Gas Station",
       "type": "station",
       "country": "GH"
     },

@@ -8,8 +8,8 @@
     25,
     4.27
   ],
-  "extracted": "2026-11-08T09:10:57.029Z",
-  "count": 489,
+  "extracted": "2026-12-06T10:28:52.688Z",
+  "count": 493,
   "stations": [
     {
       "id": 2150752711,
@@ -496,6 +496,14 @@
       "lat": 12.352796,
       "lon": -4.781038,
       "name": "Gare d'Aire Yorosso",
+      "type": "station",
+      "country": "ML"
+    },
+    {
+      "id": 14407056412,
+      "lat": 14.528628,
+      "lon": -4.091493,
+      "name": "Gare DC",
       "type": "station",
       "country": "ML"
     },
@@ -2244,6 +2252,14 @@
       "country": "ML"
     },
     {
+      "id": 14411580449,
+      "lat": 13.965909,
+      "lon": -5.363625,
+      "name": "Station OAF",
+      "type": "station",
+      "country": "ML"
+    },
+    {
       "id": 3240947035,
       "lat": 12.571472,
       "lon": -7.940436,
@@ -2296,6 +2312,14 @@
       "lat": 12.609443,
       "lon": -8.046095,
       "name": "Station Oryx",
+      "type": "station",
+      "country": "ML"
+    },
+    {
+      "id": 14411580448,
+      "lat": 13.960577,
+      "lon": -5.363206,
+      "name": "Station Ould Abdallah et Frère",
       "type": "station",
       "country": "ML"
     },
@@ -2880,6 +2904,14 @@
       "lat": 12.363062,
       "lon": -5.456067,
       "name": "Station SNF",
+      "type": "station",
+      "country": "ML"
+    },
+    {
+      "id": 14375906101,
+      "lat": 12.592984,
+      "lon": -8.018488,
+      "name": "Station so yatt",
       "type": "station",
       "country": "ML"
     },
