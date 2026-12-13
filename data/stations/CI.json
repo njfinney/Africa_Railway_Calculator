@@ -8,7 +8,7 @@
     10.74,
     -2.49
   ],
-  "extracted": "2026-12-06T10:13:52.083Z",
+  "extracted": "2026-12-13T15:52:55.416Z",
   "count": 1213,
   "stations": [
     {
@@ -45,16 +45,16 @@
     },
     {
       "id": 723976997,
-      "lat": 5.414494,
-      "lon": -4.021085,
+      "lat": 5.414408,
+      "lon": -4.020992,
       "name": "Abobo",
       "type": "halt",
       "country": "CI"
     },
     {
       "id": 13463794447,
-      "lat": 5.414027,
-      "lon": -4.021021,
+      "lat": 5.41429,
+      "lon": -4.021129,
       "name": "Abobo Banco",
       "type": "stop",
       "country": "CI"
@@ -277,8 +277,8 @@
     },
     {
       "id": 13463794448,
-      "lat": 5.397842,
-      "lon": -4.021476,
+      "lat": 5.397786,
+      "lon": -4.021698,
       "name": "Abobo Université",
       "type": "stop",
       "country": "CI"
@@ -308,9 +308,17 @@
       "country": "CI"
     },
     {
+      "id": 12348278926,
+      "lat": 5.357011,
+      "lon": -4.028531,
+      "name": "Adjamé Agban",
+      "type": "stop",
+      "country": "CI"
+    },
+    {
       "id": 12348278906,
-      "lat": 5.343249,
-      "lon": -4.029802,
+      "lat": 5.343373,
+      "lon": -4.029709,
       "name": "Adjamé Délégation",
       "type": "stop",
       "country": "CI"
@@ -369,6 +377,14 @@
       "lon": -4.028787,
       "name": "Adjamé Nouvelle Gare",
       "type": "station",
+      "country": "CI"
+    },
+    {
+      "id": 14479020020,
+      "lat": 5.246536,
+      "lon": -3.944721,
+      "name": "Aéroport FHB",
+      "type": "stop",
       "country": "CI"
     },
     {
@@ -445,8 +461,8 @@
     },
     {
       "id": 12837550667,
-      "lat": 5.495666,
-      "lon": -4.055656,
+      "lat": 5.495696,
+      "lon": -4.055538,
       "name": "Anyama Centre",
       "type": "stop",
       "country": "CI"
@@ -585,6 +601,14 @@
       "lon": -3.924906,
       "name": "Boulangerie Gare de Lion",
       "type": "station",
+      "country": "CI"
+    },
+    {
+      "id": 14478893046,
+      "lat": 5.328085,
+      "lon": -4.027605,
+      "name": "Boulevard de la Paix",
+      "type": "stop",
       "country": "CI"
     },
     {
@@ -1092,14 +1116,6 @@
       "country": "CI"
     },
     {
-      "id": 402531560,
-      "lat": 5.316134,
-      "lon": -4.020882,
-      "name": "Gare Abidjan-Lagune",
-      "type": "station",
-      "country": "CI"
-    },
-    {
       "id": 6903268820,
       "lat": 5.422308,
       "lon": -4.01632,
@@ -1224,22 +1240,6 @@
       "lat": 5.421588,
       "lon": -4.016038,
       "name": "Gare Angré Pétro Ivoire",
-      "type": "station",
-      "country": "CI"
-    },
-    {
-      "id": 9295830199,
-      "lat": 5.437657,
-      "lon": -4.044809,
-      "name": "Gare Anokoi",
-      "type": "station",
-      "country": "CI"
-    },
-    {
-      "id": 9295830200,
-      "lat": 5.437739,
-      "lon": -4.044943,
-      "name": "Gare Anokoi",
       "type": "station",
       "country": "CI"
     },
@@ -1844,14 +1844,6 @@
       "country": "CI"
     },
     {
-      "id": 4049389786,
-      "lat": 5.495835,
-      "lon": -4.055159,
-      "name": "Gare d'Anyama",
-      "type": "station",
-      "country": "CI"
-    },
-    {
       "id": 7078020134,
       "lat": 5.480634,
       "lon": -4.053341,
@@ -1911,7 +1903,7 @@
       "id": 5892936985,
       "lat": 5.788496,
       "lon": -6.600136,
-      "name": "Gare d’Odienné",
+      "name": "Gare d’Odienn��",
       "type": "station",
       "country": "CI"
     },
@@ -3149,8 +3141,8 @@
     },
     {
       "id": 12918224172,
-      "lat": 5.372699,
-      "lon": -4.031681,
+      "lat": 5.370825,
+      "lon": -4.031517,
       "name": "Gare Internationale",
       "type": "stop",
       "country": "CI"
@@ -3296,6 +3288,14 @@
       "lat": 5.315592,
       "lon": -4.014678,
       "name": "Gare lagunaire Aqualines du Plateau",
+      "type": "station",
+      "country": "CI"
+    },
+    {
+      "id": 7079693846,
+      "lat": 5.311004,
+      "lon": -4.015416,
+      "name": "Gare lagunaire Aqualines Treichville",
       "type": "station",
       "country": "CI"
     },
@@ -5653,9 +5653,9 @@
     },
     {
       "id": 12911664646,
-      "lat": 5.285951,
-      "lon": -3.98242,
-      "name": "Marcory Centre",
+      "lat": 5.286389,
+      "lon": -3.983218,
+      "name": "Marcory Zone 4",
       "type": "stop",
       "country": "CI"
     },
@@ -6005,8 +6005,8 @@
     },
     {
       "id": 1088985520,
-      "lat": 5.425575,
-      "lon": -4.021453,
+      "lat": 5.425604,
+      "lon": -4.021396,
       "name": "PN Gagnoa Gare",
       "type": "level_crossing",
       "country": "CI"
@@ -7964,14 +7964,6 @@
       "country": "CI"
     },
     {
-      "id": 845967791,
-      "lat": 5.301195,
-      "lon": -4.013803,
-      "name": "Station Service Total Sitarail",
-      "type": "station",
-      "country": "CI"
-    },
-    {
       "id": 2835322767,
       "lat": 5.41549,
       "lon": -4.005527,
@@ -9141,9 +9133,17 @@
     },
     {
       "id": 12911664647,
-      "lat": 5.296312,
-      "lon": -4.004343,
-      "name": "Treichville Hôpital",
+      "lat": 5.296403,
+      "lon": -4.004484,
+      "name": "Treichville CHU",
+      "type": "stop",
+      "country": "CI"
+    },
+    {
+      "id": 14478893049,
+      "lat": 5.301285,
+      "lon": -4.014846,
+      "name": "Treichville Gare",
       "type": "stop",
       "country": "CI"
     },

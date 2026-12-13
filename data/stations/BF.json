@@ -8,8 +8,8 @@
     15.08,
     2.4
   ],
-  "extracted": "2026-12-06T10:10:48.594Z",
-  "count": 376,
+  "extracted": "2026-12-13T15:50:52.891Z",
+  "count": 377,
   "stations": [
     {
       "id": 5829761299,
@@ -488,6 +488,14 @@
       "lat": 12.380224,
       "lon": -1.522795,
       "name": "Gare Olympia Car",
+      "type": "station",
+      "country": "BF"
+    },
+    {
+      "id": 14480618901,
+      "lat": 11.174486,
+      "lon": -4.314345,
+      "name": "Gare orodara",
       "type": "station",
       "country": "BF"
     },

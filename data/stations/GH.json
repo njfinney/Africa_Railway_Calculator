@@ -8,8 +8,8 @@
     11.17,
     1.19
   ],
-  "extracted": "2026-12-06T10:19:24.301Z",
-  "count": 750,
+  "extracted": "2026-12-13T15:59:26.489Z",
+  "count": 751,
   "stations": [
     {
       "id": 6968590872,
@@ -5888,6 +5888,14 @@
       "lat": 5.789032,
       "lon": -2.083986,
       "name": "Wassa Akropong Police station",
+      "type": "station",
+      "country": "GH"
+    },
+    {
+      "id": 14480530675,
+      "lat": 9.824983,
+      "lon": -2.674453,
+      "name": "Wechiau Police Station",
       "type": "station",
       "country": "GH"
     },

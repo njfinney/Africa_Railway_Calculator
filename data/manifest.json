@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "generated": "2026-12-06T10:46:23.327Z",
+  "generated": "2026-12-13T16:30:01.642Z",
   "countries": {
     "AO": {
       "name": "Angola",
@@ -490,7 +490,7 @@
       "stationCount": 189,
       "railwayCount": 552,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "BF": {
       "name": "Burkina Faso",
@@ -501,10 +501,10 @@
         15.08,
         2.4
       ],
-      "stationCount": 376,
+      "stationCount": 377,
       "railwayCount": 626,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "CI": {
       "name": "Côte d'Ivoire",
@@ -516,9 +516,9 @@
         -2.49
       ],
       "stationCount": 1213,
-      "railwayCount": 572,
+      "railwayCount": 570,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "GM": {
       "name": "Gambia",
@@ -532,7 +532,7 @@
       "stationCount": 49,
       "railwayCount": 5,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "GH": {
       "name": "Ghana",
@@ -543,10 +543,10 @@
         11.17,
         1.19
       ],
-      "stationCount": 750,
-      "railwayCount": 364,
+      "stationCount": 751,
+      "railwayCount": 363,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "GN": {
       "name": "Guinea",
@@ -558,9 +558,9 @@
         -7.64
       ],
       "stationCount": 338,
-      "railwayCount": 1269,
+      "railwayCount": 1271,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "GW": {
       "name": "Guinea-Bissau",
@@ -574,7 +574,7 @@
       "stationCount": 2,
       "railwayCount": 122,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "LR": {
       "name": "Liberia",
@@ -588,7 +588,7 @@
       "stationCount": 140,
       "railwayCount": 88,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "ML": {
       "name": "Mali",
@@ -602,7 +602,7 @@
       "stationCount": 493,
       "railwayCount": 1251,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "MR": {
       "name": "Mauritania",
@@ -616,7 +616,7 @@
       "stationCount": 62,
       "railwayCount": 354,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "NE": {
       "name": "Niger",
@@ -630,7 +630,7 @@
       "stationCount": 363,
       "railwayCount": 169,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "NG": {
       "name": "Nigeria",
@@ -644,7 +644,7 @@
       "stationCount": 771,
       "railwayCount": 1962,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "SN": {
       "name": "Senegal",
@@ -658,7 +658,7 @@
       "stationCount": 268,
       "railwayCount": 485,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "SL": {
       "name": "Sierra Leone",
@@ -669,10 +669,10 @@
         10,
         -10.28
       ],
-      "stationCount": 75,
+      "stationCount": 74,
       "railwayCount": 264,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     },
     "TG": {
       "name": "Togo",
@@ -686,7 +686,7 @@
       "stationCount": 179,
       "railwayCount": 317,
       "hasData": true,
-      "lastUpdated": "2026-12-06T10:45:41.128Z"
+      "lastUpdated": "2026-12-13T16:29:20.686Z"
     }
   }
 }

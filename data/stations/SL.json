@@ -8,8 +8,8 @@
     10,
     -10.28
   ],
-  "extracted": "2026-12-06T10:41:16.797Z",
-  "count": 75,
+  "extracted": "2026-12-13T16:26:31.148Z",
+  "count": 74,
   "stations": [
     {
       "id": 4530647922,
@@ -128,14 +128,6 @@
       "lat": 8.483232,
       "lon": -13.259075,
       "name": "Congo Cross Police Station",
-      "type": "station",
-      "country": "SL"
-    },
-    {
-      "id": 14455181383,
-      "lat": 8.135336,
-      "lon": -11.247215,
-      "name": "Dodo (Goma) Hydroelectric Power Station",
       "type": "station",
       "country": "SL"
     },
@@ -493,8 +485,8 @@
     },
     {
       "id": 4526166389,
-      "lat": 8.480644,
-      "lon": -13.207311,
+      "lat": 8.480643,
+      "lon": -13.207327,
       "name": "Shared Taxi to Guinea Station",
       "type": "station",
       "country": "SL"
@@ -517,8 +509,8 @@
     },
     {
       "id": 4540110915,
-      "lat": 8.488283,
-      "lon": -13.232637,
+      "lat": 8.488226,
+      "lon": -13.232625,
       "name": "stationary shop",
       "type": "station",
       "country": "SL"
