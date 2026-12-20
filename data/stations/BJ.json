@@ -8,8 +8,8 @@
     12.42,
     3.85
   ],
-  "extracted": "2026-12-13T15:48:21.293Z",
-  "count": 189,
+  "extracted": "2026-12-20T07:50:29.302Z",
+  "count": 188,
   "stations": [
     {
       "id": 4434573038,
@@ -664,14 +664,6 @@
       "lat": 6.392631,
       "lon": 1.975629,
       "name": "Nazounmè Gare",
-      "type": "station",
-      "country": "BJ"
-    },
-    {
-      "id": 7908617820,
-      "lat": 6.353734,
-      "lon": 2.086311,
-      "name": "Ouidah",
       "type": "station",
       "country": "BJ"
     },

@@ -8,8 +8,8 @@
     27.3,
     -4.83
   ],
-  "extracted": "2026-12-13T16:11:51.334Z",
-  "count": 62,
+  "extracted": "2026-12-20T08:08:18.117Z",
+  "count": 64,
   "stations": [
     {
       "id": 6560511750,
@@ -112,6 +112,22 @@
       "lat": 18.099916,
       "lon": -15.953187,
       "name": "Gare Routière محطة الحافلات",
+      "type": "station",
+      "country": "MR"
+    },
+    {
+      "id": 14484565780,
+      "lat": 18.800791,
+      "lon": -11.693753,
+      "name": "Gas Station",
+      "type": "station",
+      "country": "MR"
+    },
+    {
+      "id": 14484586566,
+      "lat": 17.957423,
+      "lon": -12.247309,
+      "name": "Gas Station",
       "type": "station",
       "country": "MR"
     },

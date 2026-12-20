@@ -8,8 +8,8 @@
     11.17,
     1.19
   ],
-  "extracted": "2026-12-13T15:59:26.489Z",
-  "count": 751,
+  "extracted": "2026-12-20T07:58:25.776Z",
+  "count": 750,
   "stations": [
     {
       "id": 6968590872,
@@ -5264,14 +5264,6 @@
       "lat": 5.655354,
       "lon": -0.263011,
       "name": "Total Energies Service Station Ofankor",
-      "type": "station",
-      "country": "GH"
-    },
-    {
-      "id": 6506345918,
-      "lat": 5.10651,
-      "lon": -1.243198,
-      "name": "Total fuelling station",
       "type": "station",
       "country": "GH"
     },

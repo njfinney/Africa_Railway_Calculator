@@ -8,8 +8,8 @@
     10.74,
     -2.49
   ],
-  "extracted": "2026-12-13T15:52:55.416Z",
-  "count": 1213,
+  "extracted": "2026-12-20T07:54:38.784Z",
+  "count": 1210,
   "stations": [
     {
       "id": 9300351953,
@@ -1903,7 +1903,7 @@
       "id": 5892936985,
       "lat": 5.788496,
       "lon": -6.600136,
-      "name": "Gare d’Odienn��",
+      "name": "Gare d’Odienné",
       "type": "station",
       "country": "CI"
     },
@@ -3268,34 +3268,10 @@
       "country": "CI"
     },
     {
-      "id": 14281964069,
-      "lat": 5.326121,
-      "lon": -3.920986,
-      "name": "Gare lagunaire Aqualines Abatta",
-      "type": "station",
-      "country": "CI"
-    },
-    {
       "id": 1227889258,
       "lat": 5.315865,
       "lon": -4.014885,
       "name": "Gare lagunaire Aqualines du Plateau",
-      "type": "station",
-      "country": "CI"
-    },
-    {
-      "id": 5213164346,
-      "lat": 5.315592,
-      "lon": -4.014678,
-      "name": "Gare lagunaire Aqualines du Plateau",
-      "type": "station",
-      "country": "CI"
-    },
-    {
-      "id": 7079693846,
-      "lat": 5.311004,
-      "lon": -4.015416,
-      "name": "Gare lagunaire Aqualines Treichville",
       "type": "station",
       "country": "CI"
     },
